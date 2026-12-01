@@ -1,64 +1,89 @@
 <!doctype html>
 <html lang="th">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ตราบาป | TRABAP</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <title>ตราบาป — TRABAP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&family=Cinzel:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
 <body>
-<div class="grain"></div>
-<header class="hero">
-  <nav><a class="brand" href="#">ตราบาป <span>TRABAP</span></a><div class="navlinks"><a href="#members">สมาชิก</a><a href="#apply">สมัครเข้าแก๊ง</a><a href="#social">ช่องทางติดต่อ</a></div></nav>
-  <div class="hero-content">
-    <p class="eyebrow">THE MARK THAT NEVER FADES</p>
-    <h1>ตราบาป</h1><p class="sub">TRABAP • OFFICIAL GANG</p>
-    <p class="intro">รอยตราที่ไม่มีวันเลือนหาย</p>
-    <a class="primary" href="#apply">สมัครเข้าร่วม</a>
-  </div>
-  <div class="hero-bottom"><span>EST. 2026</span><span>BLACK • SILVER • BLOOD RED</span></div>
-</header>
+  <div class="grain"></div>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">†</span> TRABAP <small>ตราบาป</small></a>
+    <nav><a href="#members">สมาชิก</a><a href="#join">สมัครเข้าร่วม</a><a href="#links">ช่องทาง</a><button id="adminOpen" class="nav-admin">Founder</button></nav>
+  </header>
 
-<main>
-<section class="music panel">
-  <div><p class="eyebrow">SOUND OF TRABAP</p><h2>เพลงประจำแก๊ง</h2><p class="muted">เพลงจาก YouTube ที่คุณเลือก • TRABAP THEME</p></div>
-  <div class="youtube-player">
-    <iframe id="ytPlayer" src="https://www.youtube.com/embed/Hu1wq9g5_-w?autoplay=1&loop=1&playlist=Hu1wq9g5_-w&playsinline=1&rel=0"
-      title="TRABAP Gang Theme" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
-    <p class="muted">ถ้าเพลงไม่เล่นอัตโนมัติ ให้แตะปุ่มเล่นในเครื่องเล่น YouTube หนึ่งครั้ง</p>
-  </div>
-</section>
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-content">
+        <p class="eyebrow">NO MERCY · NO FEAR · ONE FAMILY</p>
+        <h1>ตราบาป</h1>
+        <div class="latin">T R A B A P</div>
+        <p class="hero-copy">รอยแผลอาจจางหาย แต่ชื่อของเราจะถูกจดจำ</p>
+        <div class="hero-actions"><a class="btn primary" href="#join">สมัครเข้าร่วมแก๊ง</a><a class="btn ghost" href="#members">เยี่ยมชมสมาชิก</a></div>
+        <div class="scroll-note">SCROLL TO EXPLORE</div>
+      </div>
+      <div class="hero-stamp">EST.<br><b>TBP</b><br>FOREVER</div>
+    </section>
 
-<section id="members" class="section">
-  <div class="section-head"><div><p class="eyebrow">OUR PEOPLE</p><h2>สมาชิกแก๊ง</h2></div><input id="search" class="search" placeholder="ค้นหาชื่อสมาชิก..." aria-label="ค้นหาสมาชิก"></div>
-  <div id="memberList" class="member-grid"></div>
-</section>
+    <section class="music-section">
+      <div><p class="eyebrow">THE SOUND OF TRABAP</p><h2>เพลงประจำแก๊ง</h2><p class="muted">กดเล่นเพลงจากเครื่องเล่น Spotify ด้านล่าง</p></div>
+      <div class="spotify-wrap"><iframe title="เพลงประจำแก๊งบน Spotify" src="https://open.spotify.com/embed/track/5JULPd2oCK3Tz0kafLQSvl?utm_source=generator&theme=0" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe></div>
+    </section>
 
-<section id="apply" class="section apply-section">
-  <div><p class="eyebrow">JOIN THE CREW</p><h2>สมัครเข้าร่วมแก๊ง</h2><p class="muted">กรอกข้อมูลเพื่อส่งใบสมัคร ผู้ดูแลจะตรวจสอบก่อนเพิ่มเป็นสมาชิก</p></div>
-  <form id="applyForm" class="form panel">
-    <label>ชื่อเล่น<input name="nickname" required maxlength="40" placeholder="ชื่อที่ใช้เรียก"></label>
-    <label>ชื่อในเกม<input name="game" required maxlength="50" placeholder="ชื่อในเกม"></label>
-    <label>Discord<input name="discord" maxlength="60" placeholder="ชื่อผู้ใช้ Discord"></label>
-    <label>เหตุผลที่อยากเข้าร่วม<textarea name="reason" required maxlength="500" rows="4" placeholder="เขียนแนะนำตัวสั้น ๆ"></textarea></label>
-    <button class="primary" type="submit">ส่งใบสมัคร</button><p id="formMessage" class="form-message" role="status"></p>
-  </form>
-</section>
+    <section id="members" class="section">
+      <div class="section-heading"><div><p class="eyebrow">THE ROSTER</p><h2>สมาชิกของเรา</h2></div><span id="memberCount" class="count">กำลังโหลด...</span></div>
+      <div class="search-row"><input id="memberSearch" type="search" placeholder="ค้นหาชื่อสมาชิก..." aria-label="ค้นหาสมาชิก"><span>⌕</span></div>
+      <div id="memberGrid" class="member-grid"><div class="empty">กำลังโหลดรายชื่อสมาชิก...</div></div>
+    </section>
 
-<section class="section admin-section">
-  <div><p class="eyebrow">PRIVATE AREA</p><h2>จัดการใบสมัคร</h2><p class="muted">โหมดตัวอย่างบนเครื่องนี้เท่านั้น — ตั้งรหัสผ่านจริงและระบบฐานข้อมูลก่อนเผยแพร่</p></div>
-  <div class="admin-login panel"><label>รหัสผู้ดูแล<input id="adminPass" type="password" placeholder="รหัสผ่านตัวอย่าง"></label><button id="adminLogin" class="secondary">เข้าสู่ระบบผู้ดูแล</button><p id="adminMessage" class="form-message"></p></div>
-  <div id="applications" class="applications"></div>
-</section>
+    <section id="join" class="join-section">
+      <div class="join-copy"><p class="eyebrow">YOUR STORY STARTS HERE</p><h2>เข้าร่วม<br><span>ตราบาป</span></h2><p>กรอกข้อมูลให้ครบ ทีมงานจะตรวจสอบใบสมัครก่อนประกาศเป็นสมาชิก</p><div class="join-rule">01 — กรอกข้อมูลจริง<br>02 — แนบรูปโปรไฟล์<br>03 — รอ Founder ตรวจสอบ</div></div>
+      <form id="joinForm" class="join-form">
+        <label>ชื่อที่ใช้ในแก๊ง<input name="display_name" maxlength="40" required placeholder="ชื่อเล่น / ชื่อในเกม"></label>
+        <label>Instagram<input name="instagram" maxlength="80" placeholder="@username หรือ URL"></label>
+        <label>แนะนำตัว<textarea name="bio" maxlength="300" rows="3" placeholder="เล่าเกี่ยวกับตัวคุณสั้น ๆ"></textarea></label>
+        <label class="upload-label">รูปโปรไฟล์ <span>JPG / PNG / WEBP ไม่เกิน 5MB</span><input id="photo" type="file" accept="image/png,image/jpeg,image/webp" required><div id="photoPreview" class="photo-preview">เลือกรูปภาพเพื่อแสดงตัวอย่าง</div></label>
+        <button class="btn primary submit" type="submit">ส่งใบสมัคร</button>
+        <p id="formMessage" class="form-message" role="status"></p>
+      </form>
+    </section>
 
-<section id="social" class="section socials">
-  <p class="eyebrow">FIND US</p><h2>ติดตามตราบาป</h2>
-  <div class="social-grid">
-    <a href="#" target="_blank" rel="noopener">Instagram <span>ใส่ลิงก์ของแก๊ง ↗</span></a>
-    <a href="#" target="_blank" rel="noopener">TikTok <span>ใส่ลิงก์ของแก๊ง ↗</span></a>
-    <a href="#" target="_blank" rel="noopener">Discord <span>ใส่ลิงก์เชิญ ↗</span></a>
-  </div>
-</section>
-</main>
-<footer>© 2026 TRABAP • ตราบาป</footer>
-<script src="script.js"></script>
-</body></html>
+    <section id="links" class="social-section"><p class="eyebrow">FOLLOW THE MARK</p><h2>ติดตามพวกเรา</h2><div class="social-links"><a href="#" data-social="instagram">Instagram ↗</a><a href="#" data-social="tiktok">TikTok ↗</a><a href="#" data-social="discord">Discord ↗</a></div><p class="muted tiny">Founder สามารถแก้ลิงก์โซเชียลในไฟล์ script.js ได้</p></section>
+  </main>
+
+  <footer><div class="footer-mark">† TRABAP †</div><p>ตราบาป — BUILT ON LOYALTY</p><small>© <span id="year"></span> TRABAP. ALL RIGHTS RESERVED.</small></footer>
+
+  <dialog id="adminDialog" class="admin-dialog">
+    <form method="dialog" class="dialog-top"><h2>FOUNDER ACCESS</h2><button class="close" aria-label="ปิด">×</button></form>
+    <div id="adminLogin">
+      <p class="muted">เข้าสู่ระบบเพื่อจัดการใบสมัครและสมาชิก</p>
+      <label>อีเมล<input id="adminEmail" type="email" autocomplete="username" placeholder="Founder email"></label>
+      <label>รหัสผ่าน<input id="adminPassword" type="password" autocomplete="current-password" placeholder="Password"></label>
+      <button id="loginBtn" class="btn primary submit" type="button">เข้าสู่ระบบ</button>
+      <p id="loginMessage" class="form-message"></p>
+    </div>
+    <div id="adminPanel" hidden>
+      <div class="admin-head"><h3>ใบสมัครที่รอตรวจสอบ</h3><button id="logoutBtn" class="btn ghost small" type="button">ออกจากระบบ</button></div>
+      <div id="applications" class="applications"></div>
+      <h3 class="admin-subhead">เพิ่ม / แก้ไขสมาชิก</h3>
+      <form id="memberForm" class="member-edit">
+        <input name="id" type="hidden">
+        <label>ชื่อสมาชิก<input name="display_name" required maxlength="40"></label>
+        <label>ยศ<select name="rank"><option>Member</option><option>Support</option><option>Founder</option></select></label>
+        <label>Instagram<input name="instagram" maxlength="80"></label>
+        <label>คำแนะนำตัว<input name="bio" maxlength="300"></label>
+        <label>URL รูปโปรไฟล์<input name="photo_url" placeholder="URL รูปที่อัปโหลด"></label>
+        <div class="admin-actions"><button class="btn primary" type="submit">บันทึกสมาชิก</button><button id="clearMember" class="btn ghost" type="button">ล้าง</button></div>
+      </form>
+    </div>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
