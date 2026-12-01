@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ตราบาป | TRABAP</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="grain"></div>
+<header class="hero">
+  <nav><a class="brand" href="#">ตราบาป <span>TRABAP</span></a><div class="navlinks"><a href="#members">สมาชิก</a><a href="#apply">สมัครเข้าแก๊ง</a><a href="#social">ช่องทางติดต่อ</a></div></nav>
+  <div class="hero-content">
+    <p class="eyebrow">THE MARK THAT NEVER FADES</p>
+    <h1>ตราบาป</h1><p class="sub">TRABAP • OFFICIAL GANG</p>
+    <p class="intro">รอยตราที่ไม่มีวันเลือนหาย</p>
+    <a class="primary" href="#apply">สมัครเข้าร่วม</a>
+  </div>
+  <div class="hero-bottom"><span>EST. 2026</span><span>BLACK • SILVER • BLOOD RED</span></div>
+</header>
+
+<main>
+<section class="music panel">
+  <div><p class="eyebrow">SOUND OF TRABAP</p><h2>เพลงประจำแก๊ง</h2><p class="muted">เพลงจาก YouTube ที่คุณเลือก • TRABAP THEME</p></div>
+  <div class="youtube-player">
+    <iframe id="ytPlayer" src="https://www.youtube.com/embed/Hu1wq9g5_-w?autoplay=1&loop=1&playlist=Hu1wq9g5_-w&playsinline=1&rel=0"
+      title="TRABAP Gang Theme" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+    <p class="muted">ถ้าเพลงไม่เล่นอัตโนมัติ ให้แตะปุ่มเล่นในเครื่องเล่น YouTube หนึ่งครั้ง</p>
+  </div>
+</section>
+
+<section id="members" class="section">
+  <div class="section-head"><div><p class="eyebrow">OUR PEOPLE</p><h2>สมาชิกแก๊ง</h2></div><input id="search" class="search" placeholder="ค้นหาชื่อสมาชิก..." aria-label="ค้นหาสมาชิก"></div>
+  <div id="memberList" class="member-grid"></div>
+</section>
+
+<section id="apply" class="section apply-section">
+  <div><p class="eyebrow">JOIN THE CREW</p><h2>สมัครเข้าร่วมแก๊ง</h2><p class="muted">กรอกข้อมูลเพื่อส่งใบสมัคร ผู้ดูแลจะตรวจสอบก่อนเพิ่มเป็นสมาชิก</p></div>
+  <form id="applyForm" class="form panel">
+    <label>ชื่อเล่น<input name="nickname" required maxlength="40" placeholder="ชื่อที่ใช้เรียก"></label>
+    <label>ชื่อในเกม<input name="game" required maxlength="50" placeholder="ชื่อในเกม"></label>
+    <label>Discord<input name="discord" maxlength="60" placeholder="ชื่อผู้ใช้ Discord"></label>
+    <label>เหตุผลที่อยากเข้าร่วม<textarea name="reason" required maxlength="500" rows="4" placeholder="เขียนแนะนำตัวสั้น ๆ"></textarea></label>
+    <button class="primary" type="submit">ส่งใบสมัคร</button><p id="formMessage" class="form-message" role="status"></p>
+  </form>
+</section>
+
+<section class="section admin-section">
+  <div><p class="eyebrow">PRIVATE AREA</p><h2>จัดการใบสมัคร</h2><p class="muted">โหมดตัวอย่างบนเครื่องนี้เท่านั้น — ตั้งรหัสผ่านจริงและระบบฐานข้อมูลก่อนเผยแพร่</p></div>
+  <div class="admin-login panel"><label>รหัสผู้ดูแล<input id="adminPass" type="password" placeholder="รหัสผ่านตัวอย่าง"></label><button id="adminLogin" class="secondary">เข้าสู่ระบบผู้ดูแล</button><p id="adminMessage" class="form-message"></p></div>
+  <div id="applications" class="applications"></div>
+</section>
+
+<section id="social" class="section socials">
+  <p class="eyebrow">FIND US</p><h2>ติดตามตราบาป</h2>
+  <div class="social-grid">
+    <a href="#" target="_blank" rel="noopener">Instagram <span>ใส่ลิงก์ของแก๊ง ↗</span></a>
+    <a href="#" target="_blank" rel="noopener">TikTok <span>ใส่ลิงก์ของแก๊ง ↗</span></a>
+    <a href="#" target="_blank" rel="noopener">Discord <span>ใส่ลิงก์เชิญ ↗</span></a>
+  </div>
+</section>
+</main>
+<footer>© 2026 TRABAP • ตราบาป</footer>
+<script src="script.js"></script>
+</body></html>
